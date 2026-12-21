@@ -79,7 +79,7 @@
 .
 ├── README.md                  # Описание исследования и сводка результатов
 ├── requirements.txt           # Зависимости Python
-├── notebooks/                 # Ноутбуки Google Colab для обучения и оценки
+├── notebook/                  # Ноутбук Google Colab для обучения и оценки
 ├── experiments/               # Логи, CSV-метрики и графики (PR/F1/Confusion Matrix) по 9 прогонам
 ├── models/                    # Сохранённые веса лучших моделей (best.pt)
 └── presentation/              # Презентация защиты (.pptx и .pdf)
